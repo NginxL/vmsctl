@@ -66,6 +66,7 @@ func TestBuiltinContent(t *testing.T) {
 // check is mapped.
 var awaitingProfile = map[string]bool{
 	"ssh.agent-forwarding": true,
+	"ssh.client-alive":     true,
 }
 
 // TestRuleFilesAreEmbedded fails on a file under rules/ that go:embed would
